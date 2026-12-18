@@ -35,7 +35,14 @@ const Page = ({ children }) => (
     <div className="content">
       <div className="header">
         <Link to="/">
-          <h1>NumFOCUS Jobs Board</h1>
+         <div className="pageHeading">
+  <h1>
+    NumFOCUS <span>Jobs Board</span>
+  </h1>
+  <p>
+    Discover opportunities and build your career in open source.
+  </p>
+</div>
         </Link>
       </div>
       {children}
