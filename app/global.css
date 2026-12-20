@@ -57,12 +57,18 @@ a {
 }
 .filter {
   background: #eee;
-  padding: 2rem;
+  padding: 1rem;
 }
 .filter label {
-  display: inline-block;
-  white-space: nowrap;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  white-space: normal;
   margin-top: 0.5rem;
+}
+.filter select {
+  max-width: 100%;
 }
 .section {
   font-weight: bold;
