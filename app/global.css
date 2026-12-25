@@ -50,19 +50,24 @@ a {
 }
 .leftColumn {
   width: 10%;
-  min-width: 9rem;
+  min-width: 9.5rem;
   display: flex;
   flex-direction: column;
   flex-shrink: 0;
 }
 .filter {
   background: #eee;
-  padding: 2rem;
+  padding: 1.25rem;
 }
 .filter label {
-  display: inline-block;
+  display: block;
   white-space: nowrap;
   margin-top: 0.5rem;
+}
+.filter select {
+  display: block;
+  width: 100%;
+  margin-top: 0.25rem;
 }
 .section {
   font-weight: bold;

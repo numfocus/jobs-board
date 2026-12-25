@@ -52,6 +52,7 @@ const JobsFilter = ({ jobs: allJobs, buildTime }) => {
             </div>
 
             <label>
+              OSS time
               <select
                 value={filter.ossTimeGt}
                 onChange={(e) => setFilter({ ...filter, ossTimeGt: e.target.value })}
@@ -62,7 +63,6 @@ const JobsFilter = ({ jobs: allJobs, buildTime }) => {
                 <option value="75">&gt; 75%</option>
                 <option value="100">100%</option>
               </select>
-              &nbsp;OSS time
             </label>
 
             <div className="section">
