@@ -11,7 +11,11 @@ const filterJobs = (jobs, filter, now) => {
 
   if (filter.ossTimeGt) {
     const minOSS = parseInt(filter.ossTimeGt, 10);
-    jobs = jobs.filter((job) => job.percentOSS >= minOSS);
+    if (minOSS === 100) {
+      jobs = jobs.filter((job) => job.percentOSS === 100);
+    } else if (minOSS > 0) {
+      jobs = jobs.filter((job) => job.percentOSS > minOSS);
+    }
   }
 
   if (filter.remote) {
